@@ -1,0 +1,20 @@
+Self-hosted font software
+=========================
+
+All font files are original, unmodified upstream binaries. Filenames alone
+were normalized to lowercase for local URLs; internal font names are unchanged.
+All fonts are licensed under the SIL Open Font License 1.1. Complete original
+copyright and license texts for each family are included in OFL.txt.
+
+SUIT Variable
+-------------
+Version: 2.0.5
+Family: SUIT Variable; normal style; variable weights 100–900
+Copyright (c) 2022, SUNN (http://sun.fo/suit); Reserved Font Name SUIT.
+Official source: https://github.com/sun-typeface/SUIT
+Pinned source: https://github.com/sun-typeface/SUIT/blob/v2.0.5/fonts/variable/woff2/SUIT-Variable.woff2
+Original filename: SUIT-Variable.woff2
+Local filename: suit-variable.woff2
+Bytes: 624536
+Git blob SHA-1: 89d7e4c28fe8069a8110a79dc7ca3cd446745de9
+SHA-256: aa894a204d5a6fbae259dac6868d350cbd373a390caee0313f92946af741df23
